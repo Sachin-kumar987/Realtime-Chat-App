@@ -2,6 +2,10 @@
 
 A real-time chat application whose style is heavily inspired by WhatsApp. Built using the MERN Stack (`MongoDB`, `Express.js`, `React`, `Node.js`) with `Firebase` for file storage and `Socket.IO` for instant messaging.
 
+🚀 Developed by Sachin Kumar
+
+I’m a Full Stack Developer (MERN) passionate about building secure, user-friendly web applications. This real-time chat app project demonstrates my ability to work with real-time technologies (Socket.IO), Firebase file handling, authentication systems, and scalable backend architectures. This is part of my portfolio showcasing my skills in full-stack development.
+
 > [!WARNING]
 > Messages sent in direct messages and group chats are **_not encrypted_** and are stored as **_plain text_** in the database. **DO NOT share** sensitive information, such as passwords, financial details, or any private data that you use in other applications or accounts. Use this chat app only for the purpose of previewing a demo application.
 
